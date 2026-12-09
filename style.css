@@ -43,6 +43,7 @@ p{
     justify-content: center;
     color: black;
     font-family: montserrat;
+    gap: 10px 20px;
 }
 
 .fade-in {
