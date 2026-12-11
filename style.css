@@ -46,6 +46,15 @@ p{
     gap: 10px 20px;
 }
 
+.Comic_Layout
+{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: black;
+    font-family: montserrat;
+}
+
 .fade-in {
 	opacity: 1;
 	animation-name: fadeInOpacity;
