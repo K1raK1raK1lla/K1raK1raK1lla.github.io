@@ -10,6 +10,11 @@ a
     align-items: center;
 }
 
+a:hover
+{
+    color: rgb(216, 112, 147);
+}
+
 nav{
     color: darkblue;
     font-family: montserrat;
